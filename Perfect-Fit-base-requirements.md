@@ -27,7 +27,7 @@ The requirements are as follows (non-exhaustive list):
 * Do not make assumptions (e.g., about the user certainly experiencing certain symptoms. Posit more suggestively ‘maybe you are noticing …').  
 
 
-**From Michie taxonomies: **
+**From Michie taxonomies**
 * Set graded tasks, small achievable steps where appropriate. 
 Michie et al (2011) (paper on Smoking Cessation support): 
 * RD1 Tailor interactions appropriately: Use relevant information from the client to tailor the behavioural support provided
