@@ -28,7 +28,8 @@ The requirements are as follows (non-exhaustive list):
 
 
 **From Michie taxonomies**
-* Set graded tasks, small achievable steps where appropriate. 
+* Set graded tasks, small achievable steps where appropriate.
+ 
 Michie et al (2011) (paper on Smoking Cessation support): 
 * RD1 Tailor interactions appropriately: Use relevant information from the client to tailor the behavioural support provided
 * RD2 Emphasise choice: Emphasise client choice within the bounds of evidence based practice
